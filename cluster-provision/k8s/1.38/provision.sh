@@ -18,6 +18,15 @@
 
 set -eux -o pipefail
 
+(
+  { set +e; } 2>/dev/null
+  export TZ='UTC'
+  date
+  hwclock --get
+  timedatectl status
+  exit 0
+)
+
 KUBEVIRTCI_SHARED_DIR='/var/lib/kubevirtci'
 mkdir -p "${KUBEVIRTCI_SHARED_DIR}"
 
