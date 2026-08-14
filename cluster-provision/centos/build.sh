@@ -40,5 +40,6 @@ ${CRI_BIN} build \
   --build-arg=BUILDARCH="${BUILDARCH}" \
   --build-arg=CENTOS_BUILD="${CENTOS_BUILD}" \
   --build-arg=CENTOS_VERSION="${CENTOS_VERSION}" \
+  --squash \
   --tag="${IMAGE_NAME}" \
   "$@" "${SCRIPT_DIR}"
